@@ -1,0 +1,2154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rivora Tours | Discover Sri Lanka</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* BASIC STYLES */
+
+:root {
+    --deep: #071B33;
+    --cream: #0D2B49;
+    --ink: #F5F9FC;
+    --gold: #8ED8F8;
+    --muted: #B8C9D8;
+    --line: #24445F;
+    --card: #163D5C;
+}
+
+body {
+    background: #8ED8F8;
+    color: #F5F9FC;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #8ED8F8;
+    color: #8ED8F8;
+    font-family: "DM Sans", sans-serif;
+}
+
+.wrap {
+    width: min(1160px, 92%);
+    margin: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #080F0D;
+}
+
+.nav {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--gold);
+    font-size: 19px;
+}
+
+.brand span {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-top: 4px;
+}
+
+.navlinks {
+    display: flex;
+    gap: 25px;
+    color: #D5DDD6;
+    font-size: 13px;
+}
+
+.navlinks a:hover {
+    color: var(--gold);
+}
+
+.navcta, .btn {
+    background: var(--gold);
+    color: #101916;
+    border: 0;
+    border-radius: 5px;
+    padding: 13px 19px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn.gold {
+    background: var(--gold);
+    color: #101916;
+}
+
+.btn.outline {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+/* HOME HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    color: white;
+
+    background:
+    linear-gradient(
+        90deg,
+        #071d19dc,
+        #0b29248c,
+        #0b29242b
+    ),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2200&q=85")
+    center/cover;
+
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.hero-inner {
+    padding: 70px 7%;
+    max-width: 700px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font: 600 clamp(42px, 6vw, 72px)/1.08 "Playfair Display", serif;
+    margin: 18px 0;
+}
+
+.hero p {
+    max-width: 530px;
+    color: #f3f0e8;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 82px 0;
+    background: #101916;
+}
+
+.section-head {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 36px;
+}
+
+.section-head h2 {
+    font: 600 clamp(31px, 4vw, 45px) "Playfair Display", serif;
+    color: #F5F0E5;
+    margin: 10px 0;
+}
+
+.section-head p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* DESTINATION CARDS */
+
+.dest-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.dest {
+    background: #19241F;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: .2s;
+}
+
+.dest:hover {
+    transform: translateY(-4px);
+}
+
+.dest img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.dest-body {
+    padding: 17px;
+}
+
+.dest-body h3 {
+    margin: 0 0 5px;
+    color: var(--gold);
+    font: 600 22px "Playfair Display", serif;
+}
+
+.dest-body p {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 0 0 14px;
+}
+
+.dest-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.pick {
+    accent-color: var(--gold);
+    width: 17px;
+    height: 17px;
+}
+
+/* TOUR BUILDER */
+
+.builder {
+    background: #19241F;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 18px 55px #00000030;
+}
+
+.builder-grid {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 26px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block;
+    font-weight: 700;
+    color: var(--gold);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: #101916;
+    color: #F5F0E5;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: 1px solid var(--gold);
+    border-color: var(--gold);
+}
+
+.field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.chosen {
+    background: #101916;
+    padding: 17px;
+    border-radius: 8px;
+    min-height: 160px;
+}
+
+.chosen ol {
+    padding-left: 23px;
+    margin: 10px 0;
+    color: #D5DDD6;
+}
+
+.chosen li {
+    padding: 5px 0;
+}
+
+.small {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.tag {
+    display: inline-block;
+    background: #26352D;
+    color: #F5F0E5;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    margin: 3px;
+}
+
+/* GENERATED TOUR PLAN */
+
+.plan {
+    display: none;
+    margin-top: 26px;
+    border-top: 1px solid var(--line);
+    padding-top: 25px;
+}
+
+.plan-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.plan h3 {
+    font: 600 28px "Playfair Display", serif;
+    color: var(--gold);
+    margin: 0 0 5px;
+}
+
+.day {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.daynum {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.day h4 {
+    margin: 0 0 5px;
+    color: #F5F0E5;
+}
+
+.day p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.map-note {
+    background: #26352D;
+    padding: 18px;
+    border-radius: 8px;
+    color: #F5F0E5;
+    line-height: 1.6;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* EXPERIENCE SECTION */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.feature {
+    padding: 24px;
+    background: #19241F;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.feature b {
+    color: var(--gold);
+}
+
+.feature p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    background: #080F0D;
+    color: white;
+    padding: 65px 0;
+}
+
+.contact h2 {
+    font: 600 38px "Playfair Display", serif;
+    margin: 10px 0;
+}
+
+.contact p {
+    color: #D5DDD6;
+    line-height: 1.7;
+}
+
+.contactrow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #050A08;
+    color: #b9c7bf;
+    padding: 20px 0;
+    font-size: 12px;
+}
+
+.footer .wrap {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:800px) {
+
+    .navlinks {
+        display: none;
+    }
+
+    .hero {
+        min-height: 510px;
+    }
+
+    .dest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .builder-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+}
+
+@media(max-width:520px) {
+
+    .dest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field-row {
+        grid-template-columns: 1fr;
+    }
+
+    .builder {
+        padding: 17px;
+    }
+
+    .hero-inner {
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .navcta {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+}
+
+/* PDF / PRINT STYLES */
+
+@media print {
+
+    body {
+        background: white;
+        color: #111;
+        font-family: Arial, sans-serif;
+    }
+
+    .no-print,
+    header,
+    main > section:not(#builder),
+    .builder > .builder-grid,
+    .builder > .section-head,
+    .footer,
+    .contact {
+        display: none !important;
+    }
+
+    #builder {
+        display: block !important;
+        padding: 0 !important;
+        background: white !important;
+    }
+
+    .wrap {
+        width: 100%;
+    }
+
+    .builder {
+        border: 0;
+        box-shadow: none;
+        padding: 0;
+        background: white;
+    }
+
+    .plan {
+        display: block !important;
+        border: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    .plan-top {
+        border-bottom: 2px solid #123b32;
+        padding-bottom: 14px;
+        margin-bottom: 8px;
+    }
+
+    .plan h3 {
+        font-size: 25px;
+        color: #123b32;
+    }
+
+    .day {
+        break-inside: avoid;
+        padding: 12px 0;
+    }
+
+    .print-brand {
+        display: block !important;
+        text-align: center;
+        margin-bottom: 18px;
+    }
+
+    .print-brand strong {
+        font-size: 19px;
+        letter-spacing: 3px;
+        color: #123b32;
+    }
+
+    .print-brand small {
+        display: block;
+        letter-spacing: 4px;
+        color: #a88950;
+    }
+
+    @page {
+        size: A4;
+        margin: 16mm;
+    }
+}
+
+.print-brand {
+    display: none;
+}
+
+/* RIVORA TOURS - PROFESSIONAL NAVY & GOLD THEME */
+
+:root {
+    --green: #0E2035;
+    --deep: #07111F;
+    --gold: #D6B879;
+    --cream: #0E2035;
+    --ink: #F5F3ED;
+    --muted: #AAB8C7;
+    --white: #FFFFFF;
+    --line: #29415A;
+    --card: #142B43;
+}
+
+/* MAIN BACKGROUND */
+
+body {
+    background: #07111F !important;
+    color: #F5F3ED;
+}
+
+/* SECTIONS */
+
+section {
+    background: #0E2035 !important;
+}
+
+/* HEADER */
+
+header {
+    background: #07111F;
+}
+
+.brand {
+    color: #FFFFFF;
+}
+
+.navlinks {
+    color: #D5DFEA;
+}
+
+.navlinks a:hover {
+    color: #D6B879;
+}
+
+/* BUTTONS */
+
+.navcta,
+.btn {
+    background: #D6B879;
+    color: #101B2B;
+    transition: 0.3s;
+}
+
+.navcta:hover,
+.btn:hover {
+    background: #E8D09B;
+    transform: translateY(-2px);
+}
+
+.btn.gold {
+    background: #D6B879;
+    color: #101B2B;
+}
+
+/* HEADINGS */
+
+.section-head h2,
+.dest-body h3,
+.plan h3,
+.day h4,
+.field label {
+    color: #F5F3ED;
+}
+
+/* DESTINATION CARDS */
+
+.dest,
+.feature {
+    background: #142B43 !important;
+    border: 1px solid #29415A;
+}
+
+.dest-body p,
+.feature p {
+    color: #AAB8C7;
+}
+
+.pick {
+    accent-color: #D6B879;
+}
+
+/* TOUR BUILDER */
+
+.builder {
+    background: #142B43 !important;
+    border: 1px solid #29415A;
+}
+
+.field input,
+.field select,
+.field textarea {
+    background: #0B1B2D;
+    color: #FFFFFF;
+    border: 1px solid #35516C;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: 1px solid #D6B879;
+}
+
+.chosen {
+    background: #0B1B2D;
+    color: #FFFFFF;
+}
+
+.chosen ol {
+    color: #D5DFEA;
+}
+
+.tag {
+    background: #203B56;
+    color: #F5F3ED;
+}
+
+/* TOUR PLAN */
+
+.plan {
+    border-color: #29415A;
+}
+
+.day {
+    border-color: #29415A;
+}
+
+.daynum,
+.eyebrow {
+    color: #D6B879;
+}
+
+.map-note {
+    background: #203B56;
+    color: #F5F3ED;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #07111F !important;
+}
+
+.contact p {
+    color: #B9C5D3;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #050C17 !important;
+    color: #AAB8C7;
+}
+
+/* SELECTION */
+
+::selection {
+    background: #D6B879;
+    color: #07111F;
+}
+
+/* =================================
+   SOCIAL MEDIA CONTACT SECTION
+================================= */
+
+.social-contact {
+    width: 100%;
+    padding: 70px 20px;
+    background: #0D1B2A;
+    text-align: center;
+}
+
+.social-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Subtitle */
+
+.social-subtitle {
+    color: #7DD3FC;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* Heading */
+
+.social-content h2 {
+    color: #FFFFFF;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+/* Description */
+
+.social-content p {
+    color: #AAB8C7;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+
+/* SOCIAL ICON CONTAINER */
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+/* EACH SOCIAL ITEM */
+
+.social-item {
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    text-decoration: none;
+    color: #FFFFFF;
+
+    transition: all 0.3s ease;
+}
+
+
+/* CIRCULAR ICON */
+
+.social-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #16476A;
+    border: 1px solid #28658B;
+    border-radius: 50%;
+
+    transition: all 0.3s ease;
+}
+
+
+/* ICON STYLE */
+
+.social-icon i {
+    color: #7DD3FC;
+    font-size: 25px;
+    transition: all 0.3s ease;
+}
+
+
+/* SOCIAL NAME */
+
+.social-item span {
+    color: #DCEAF5;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+/* HOVER EFFECT */
+
+.social-item:hover {
+    transform: translateY(-8px);
+}
+
+.social-item:hover .social-icon {
+    background: #7DD3FC;
+    border-color: #7DD3FC;
+    box-shadow: 0 8px 25px rgba(125, 211, 252, 0.2);
+}
+
+.social-item:hover .social-icon i {
+    color: #0D1B2A;
+}
+
+.social-item:hover span {
+    color: #7DD3FC;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .social-contact {
+        padding: 55px 15px;
+    }
+
+    .social-content h2 {
+        font-size: 28px;
+    }
+
+    .social-content p {
+        font-size: 13px;
+    }
+
+    .social-icons {
+        gap: 25px 15px;
+    }
+
+    .social-item {
+        width: 85px;
+    }
+
+    .social-icon {
+        width: 58px;
+        height: 58px;
+    }
+
+    .social-icon i {
+        font-size: 22px;
+    }
+
+}
+
+.more-details-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    color: #7DD3FC;
+    border: 1px solid #7DD3FC;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.more-details-btn:hover {
+    background: #7DD3FC;
+    color: #07111F;
+}
+
+/* HERO BACKGROUND SLIDESHOW */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero-slideshow {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.hero-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.hero-slide.active {
+    opacity: 1;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(7,17,31,0.90),
+        rgba(7,17,31,0.55)
+    );
+    z-index: -1;
+}
+
+.hero-inner {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* PHOTO GALLERY */
+
+.travel-gallery {
+    padding: 60px 5%;
+    background: #07111F;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 260px;
+    gap: 18px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #29415A;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* FULL SCREEN PHOTO */
+
+.gallery-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 5, 15, 0.95);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.gallery-lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.gallery-close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 190px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 230px;
+    }
+}
+
+
+
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<header class="wrap">
+
+<nav class="nav">
+
+<a class="brand" href="#">
+RIVORA TOURS
+<span>DISCOVER • EXPERIENCE • EXPLORE</span>
+</a>
+
+<div class="navlinks">
+<a href="#destinations">Destinations</a>
+<a href="#builder">Build Your Tour</a>
+<a href="#experiences">Experiences</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+
+<a class="navcta" href="#builder">
+Plan Your Trip ↗
+</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<!-- HOME SECTION -->
+
+<section class="wrap hero">
+
+    <div class="hero-slideshow">
+        <div class="hero-slide active" style="background-image: url('Home/hero2.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('Home/hero6.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('Home/hero3.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('Home/hero4.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('Home/hero5.jpg');"></div>
+    </div>
+
+    <div class="hero-inner">
+
+        <div class="eyebrow">
+            Your island. Your journey.
+        </div>
+
+        <h1>
+            Discover Sri Lanka,
+            <br>
+            your own way.
+        </h1>
+
+        <p>
+            From misty mountain escapes to golden beaches
+            and ancient kingdoms, create a journey shaped
+            around the places you love.
+        </p>
+
+        <div class="hero-actions">
+
+            <a class="btn gold" href="#builder">
+                Build Your Own Tour →
+            </a>
+
+            <a class="btn outline" href="#destinations">
+                Explore Destinations
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- DESTINATIONS -->
+
+<section class="section wrap" id="destinations">
+
+<div class="section-head">
+
+<div class="eyebrow">
+Find your inspiration
+</div>
+
+<h2>Places you'll fall in love with</h2>
+
+<p>
+Explore Sri Lanka's unforgettable destinations.
+Choose the places you want to visit and add
+them to your personal tour.
+</p>
+
+</div>
+
+<div class="dest-grid" id="destGrid"></div>
+
+</section>
+
+<!-- TOUR BUILDER -->
+
+<section class="section" id="builder">
+
+<div class="wrap">
+
+<div class="section-head">
+
+<div class="eyebrow">
+Made by you
+</div>
+
+<h2>Build your own Sri Lanka tour</h2>
+
+<p>
+Select your favourite destinations, choose
+your travel style and create your own itinerary.
+</p>
+
+</div>
+
+<div class="builder">
+
+<div class="builder-grid">
+
+<div>
+
+<div class="field">
+
+<label>1. Choose destinations</label>
+
+<div id="builderChoices" class="small"></div>
+
+</div>
+
+<div class="field">
+
+<label for="duration">
+2. How many days?
+</label>
+
+<select id="duration">
+
+<option>3</option>
+<option>5</option>
+<option selected>7</option>
+<option>10</option>
+<option>14</option>
+<option>21</option>
+
+</select>
+
+</div>
+
+<div class="field-row">
+
+<div class="field">
+
+<label for="travellers">
+3. Travellers
+</label>
+
+<select id="travellers">
+
+<option>1</option>
+<option selected>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+<option>6+</option>
+
+</select>
+
+</div>
+
+<div class="field">
+
+<label for="style">
+4. Travel style
+</label>
+
+<select id="style">
+
+<option>Mixed experiences</option>
+<option>Nature & adventure</option>
+<option>Beaches & relaxation</option>
+<option>Culture & history</option>
+<option>Wildlife & safari</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="field">
+
+<label for="startDate">
+5. Preferred start date
+</label>
+
+<input type="date" id="startDate">
+
+</div>
+
+<div class="field">
+
+<label for="notes">
+Anything else?
+</label>
+
+<textarea id="notes" rows="3"
+placeholder="Your special requests..."></textarea>
+
+</div>
+
+<button class="btn" id="makePlan">
+Create My Tour Plan →
+</button>
+
+<p class="small">
+This is a suggested itinerary. Travel times,
+tickets and availability should be confirmed.
+</p>
+
+</div>
+
+<div>
+
+<div class="chosen">
+
+<b style="color:var(--gold)">
+Your selected destinations
+</b>
+
+<ol id="selectedList">
+<li>No destinations selected yet.</li>
+</ol>
+
+</div>
+
+<div class="map-note">
+
+<b>Your journey, your order</b>
+
+<br>
+
+Choose destinations in the order you would
+like to visit them.
+
+</div>
+
+</div>
+
+</div>
+
+<!-- GENERATED PLAN -->
+
+<div class="plan" id="plan">
+
+<div class="print-brand">
+
+<strong>RIVORA TOURS</strong>
+
+<small>YOUR SRI LANKA JOURNEY</small>
+
+</div>
+
+<div class="plan-top">
+
+<div>
+
+<div class="eyebrow">
+Your personal itinerary
+</div>
+
+<h3 id="planTitle">
+Your Sri Lanka Tour
+</h3>
+
+<div class="small" id="planMeta"></div>
+
+</div>
+
+<div class="actions no-print">
+
+<button class="btn gold"
+onclick="window.print()">
+
+Download / Print PDF
+
+</button>
+
+<button class="btn" id="whatsapp">
+
+Send to Rivora Tours ↗
+
+</button>
+
+</div>
+
+</div>
+
+<div id="itinerary"></div>
+
+<div class="map-note">
+
+<b>Planning note</b>
+
+<br>
+
+This is a suggested itinerary, not a confirmed
+booking. Rivora Tours can review your selected
+route and discuss arrangements with you.
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</section>
+
+<!-- EXPERIENCES -->
+
+<section class="section wrap" id="experiences">
+
+<div class="section-head">
+
+<div class="eyebrow">
+The island has it all
+</div>
+
+<h2>Travel the way you love</h2>
+
+<p>
+Build a trip around the experiences
+that matter most to you.
+</p>
+
+</div>
+
+<div class="feature-grid">
+
+<div class="feature">
+
+<b>Nature & Adventure</b>
+
+<p>
+Mountain scenery, waterfalls, hiking
+and scenic train journeys.
+</p>
+
+</div>
+
+<div class="feature">
+
+<b>Culture & Heritage</b>
+
+<p>
+Ancient cities, historic forts and
+local traditions.
+</p>
+
+</div>
+
+<div class="feature">
+
+<b>Beaches & Wildlife</b>
+
+<p>
+Coastal escapes, ocean experiences
+and wildlife adventures.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="wrap contactrow">
+
+<div>
+
+<div class="eyebrow">
+Let's plan something memorable
+</div>
+
+<h2>Your journey starts here.</h2>
+
+<p>
+Create your itinerary and send it to
+Rivora Tours to discuss the next steps.
+</p>
+
+</div>
+
+<a class="btn gold" href="#builder">
+Create your tour →
+</a>
+
+</div>
+
+
+<!-- PHOTO GALLERY -->
+
+<section class="travel-gallery" id="gallery">
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="Gallery/tour1.jpg" alt="Travel Photo">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Gallery/tour2.jpg" alt="Travel Photo">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Gallery/tour3.jpg" alt="Travel Photo">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Gallery/tour4.jpg" alt="Travel Photo">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Gallery/tour5.jpg" alt="Travel Photo">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Gallery/tour6.jpg" alt="Travel Photo">
+        </div>
+
+    </div>
+
+</section>
+
+<div class="gallery-lightbox" id="galleryLightbox">
+    <span class="gallery-close">&times;</span>
+    <img id="lightboxImage" src="" alt="Travel Photo">
+</div>
+
+
+<!-- SOCIAL MEDIA CONTACT SECTION -->
+
+<section class="social-contact">
+
+    <div class="social-content">
+
+        <span class="social-subtitle">
+            FOLLOW OUR JOURNEY
+        </span>
+
+        <h2>Find Us Online</h2>
+
+        <p>
+            Stay connected with Rivora Tours.
+            Follow us and discover the beauty of Sri Lanka.
+        </p>
+
+        <div class="social-icons">
+
+            <!-- Facebook -->
+            <a href="YOUR_FACEBOOK_LINK"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-item">
+
+                <div class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </div>
+
+                <span>Facebook</span>
+
+            </a>
+
+
+            <!-- YouTube -->
+            <a href="YOUR_YOUTUBE_LINK"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-item">
+
+                <div class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </div>
+
+                <span>YouTube</span>
+
+            </a>
+
+
+            <!-- TikTok -->
+            <a href="YOUR_TIKTOK_LINK"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-item">
+
+                <div class="social-icon">
+                    <i class="fab fa-tiktok"></i>
+                </div>
+
+                <span>TikTok</span>
+
+            </a>
+
+
+            <!-- WhatsApp -->
+            <a href="YOUR_WHATSAPP_LINK"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-item">
+
+                <div class="social-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+
+                <span>WhatsApp</span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="wrap">
+
+<span>
+ © Pulasthi Mihiran All Rights Reserved.<br><span id="year"></span>
+  Designed with PM and Creativity.
+</span>
+
+<span>
+Discover • Experience • Explore Sri Lanka
+</span>
+
+</div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+/* DESTINATION DATA */
+
+const destinations = [
+
+{
+name:"Sigiriya",
+area:"Cultural Triangle",
+type:"Culture & history",
+desc:"Discover the iconic rock fortress and its surrounding landscapes.",
+img:"images/sigiriya.jpg"
+},
+
+{
+name:"Kandy",
+area:"Central Province",
+type:"Culture & history",
+desc:"Explore heritage, lakeside scenery and the hill-country gateway.",
+img:"images/kandy.jpg"
+},
+
+{
+name:"Nuwara Eliya",
+area:"Hill Country",
+type:"Nature & adventure",
+desc:"Enjoy cool-climate landscapes and beautiful tea country.",
+img:"images/nurawaEliya.jpg"
+},
+
+{
+name:"Ella",
+area:"Uva Province",
+type:"Nature & adventure",
+desc:"Take in mountain views and green valleys.",
+img:"images/Ella.jpg"
+},
+
+{
+name:"Galle",
+area:"Southern Province",
+type:"Culture & history",
+desc:"Explore the historic fort and coastal streets.",
+img:"images/Galle.jpg"
+},
+
+{
+name:"Mirissa",
+area:"Southern Coast",
+type:"Beaches & relaxation",
+desc:"Relax by the beach and enjoy the southern coastline.",
+img:"images/mirissa.jpg"
+},
+
+{
+name:"Yala",
+area:"Southeastern Sri Lanka",
+type:"Wildlife & safari",
+desc:"Explore a national park and its diverse wildlife.",
+img:"images/yala.jpg"
+},
+
+{
+name:"Anuradhapura",
+area:"North Central Province",
+type:"Culture & history",
+desc:"Visit the ancient city and its remarkable heritage.",
+img:"images/Anuradhapura.jpg"
+},
+
+{
+name:"Trincomalee",
+area:"Eastern Province",
+type:"Beaches & relaxation",
+desc:"Discover the east coast and its beaches.",
+img:"images/Trincomalee.jpg"
+},
+
+{
+name:"Horton Plains",
+area:"Central Highlands",
+type:"Nature & adventure",
+desc:"Experience highland grasslands and nature trails.",
+img:"images/Horton Plains.jpg"
+},
+
+{
+name:"Dambulla",
+area:"Central Province",
+type:"Culture & history",
+desc:"Explore the cave temple and cultural region.",
+img:"images/Dambulla.jpg"
+},
+
+{
+name:"Arugam Bay",
+area:"Eastern Coast",
+type:"Beaches & relaxation",
+desc:"Enjoy the laid-back coast and surf culture.",
+img:"images/Arugam Bay.jpg"
+}
+
+];
+
+
+/* SELECTED DESTINATIONS */
+
+let selected = [];
+
+
+/* HTML ELEMENTS */
+
+const grid = document.getElementById("destGrid");
+
+const choices =
+document.getElementById("builderChoices");
+
+const list =
+document.getElementById("selectedList");
+
+
+/* DISPLAY DESTINATIONS */
+
+function render() {
+
+grid.innerHTML = destinations.map(d => `
+
+<article class="dest">
+
+<img src="${d.img}" alt="${d.name}" loading="lazy">
+
+<div class="dest-body">
+
+<h3>${d.name}</h3>
+
+<a href="Sigiriya/sigiriya.html" class="more-details-btn">
+    More Details
+    <i class="fas fa-arrow-right"></i>
+</a>
+
+<p>${d.area} · ${d.type}</p>
+
+<div class="dest-foot">
+
+<span>${d.desc}</span>
+
+<label>
+
+<input
+class="pick"
+type="checkbox"
+${selected.includes(d.name) ? "checked" : ""}
+onchange="togglePlace('${d.name}',this.checked)">
+
+</label>
+
+</div>
+</div>
+</article>
+
+`).join("");
+
+
+/* BUILDER CHECKBOXES */
+
+choices.innerHTML = destinations.map(d => `
+
+<label class="tag">
+
+<input
+type="checkbox"
+${selected.includes(d.name) ? "checked" : ""}
+onchange="togglePlace('${d.name}',this.checked)">
+
+${d.name}
+
+</label>
+
+`).join("");
+
+
+/* SELECTED LIST */
+
+list.innerHTML = selected.length
+
+? selected.map(n => `<li>${n}</li>`).join("")
+
+: "<li>No destinations selected yet.</li>";
+
+}
+
+
+/* ADD / REMOVE DESTINATIONS */
+
+function togglePlace(name, checked) {
+
+if (checked && !selected.includes(name)) {
+
+selected.push(name);
+
+}
+
+if (!checked) {
+
+selected = selected.filter(
+place => place !== name
+);
+
+}
+
+render();
+
+}
+
+
+/* DESTINATION ACTIVITIES */
+
+function activities(name) {
+
+const descriptions = {
+
+"Sigiriya":
+"Visit the Sigiriya area and explore its celebrated heritage and surrounding scenery.",
+
+"Kandy":
+"Discover Kandy's cultural landmarks and enjoy time around the lake.",
+
+"Nuwara Eliya":
+"Explore tea-country scenery, gardens and the cool hill-country atmosphere.",
+
+"Ella":
+"Enjoy viewpoints, nature walks and the relaxed mountain-town atmosphere.",
+
+"Galle":
+"Explore Galle Fort, its historic streets and coastal views.",
+
+"Mirissa":
+"Enjoy the beach and take time to relax by the southern coast.",
+
+"Yala":
+"Plan a guided national-park safari, subject to park rules and availability.",
+
+"Anuradhapura":
+"Discover the ancient city and its important historical sites.",
+
+"Trincomalee":
+"Enjoy the east-coast scenery and coastal attractions.",
+
+"Horton Plains":
+"Set aside time for highland nature trails. Check park access and weather.",
+
+"Dambulla":
+"Explore the Dambulla cave temple and nearby attractions.",
+
+"Arugam Bay":
+"Enjoy the coastline and surf-town atmosphere."
+
+};
+
+return descriptions[name] ||
+"Explore the destination and enjoy its local highlights.";
+
+}
+
+
+/* CREATE TOUR PLAN */
+
+document.getElementById("makePlan")
+.addEventListener("click", function() {
+
+if (selected.length === 0) {
+
+alert("Please select at least one destination.");
+
+return;
+
+}
+
+const days =
+Number(document.getElementById("duration").value);
+
+const travellers =
+document.getElementById("travellers").value;
+
+const style =
+document.getElementById("style").value;
+
+const date =
+document.getElementById("startDate").value;
+
+const notes =
+document.getElementById("notes").value;
+
+
+const route = [...selected];
+
+const itinerary =
+document.getElementById("itinerary");
+
+itinerary.innerHTML = "";
+
+
+/* GENERATE DAY BY DAY PLAN */
+
+for (let i = 0; i < days; i++) {
+
+let place = route[
+Math.min(
+route.length - 1,
+Math.floor(i * route.length / days)
+)
+];
+
+let description = activities(place);
+
+if (
+i > 0 &&
+route[
+Math.min(
+route.length - 1,
+Math.floor((i - 1) * route.length / days)
+)
+] === place
+) {
+
+description =
+"Enjoy a flexible day to explore more of the area, relax or add an optional local experience.";
+
+}
+
+const day = document.createElement("div");
+
+day.className = "day";
+
+day.innerHTML = `
+
+<div class="daynum">
+
+DAY ${String(i + 1).padStart(2, "0")}
+
+</div>
+
+<div>
+
+<h4>${place}</h4>
+
+<p>${description}</p>
+
+</div>
+
+`;
+
+itinerary.appendChild(day);
+
+}
+
+
+/* TOUR DETAILS */
+
+document.getElementById("planTitle")
+.textContent = `${days}-Day Sri Lanka Discovery`;
+
+document.getElementById("planMeta")
+.textContent =
+
+`${route.join(" → ")} · ${travellers} traveller(s) · ${style}`
+
++ (date ? ` · Start: ${date}` : "")
+
++ (notes ? ` · Notes: ${notes}` : "");
+
+
+/* SHOW PLAN */
+
+document.getElementById("plan").style.display = "block";
+
+document.getElementById("plan").scrollIntoView({
+
+behavior: "smooth",
+
+block: "start"
+
+});
+
+});
+
+
+/* WHATSAPP ENQUIRY */
+
+document.getElementById("whatsapp")
+.addEventListener("click", function() {
+
+const message = `
+
+Hello Rivora Tours!
+
+I created a Sri Lanka tour plan.
+
+Destinations:
+${selected.join(" → ")}
+
+Duration:
+${document.getElementById("duration").value} days
+
+Travellers:
+${document.getElementById("travellers").value}
+
+Travel style:
+${document.getElementById("style").value}
+
+Preferred date:
+${document.getElementById("startDate").value || "Not selected"}
+
+Additional notes:
+${document.getElementById("notes").value || "None"}
+
+Please contact me to discuss arrangements.
+
+`;
+
+window.open(
+
+"https://wa.me/?text=" +
+encodeURIComponent(message),
+
+"_blank"
+
+);
+
+});
+
+// HERO BACKGROUND SLIDESHOW
+
+const heroSlides = document.querySelectorAll(".hero-slide");
+
+let currentSlide = 0;
+
+setInterval(() => {
+
+    heroSlides[currentSlide].classList.remove("active");
+
+    currentSlide = (currentSlide + 1) % heroSlides.length;
+
+    heroSlides[currentSlide].classList.add("active");
+
+}, 10000);
+
+
+
+const galleryItems = document.querySelectorAll(".gallery-item");
+const lightbox = document.getElementById("galleryLightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const closeButton = document.querySelector(".gallery-close");
+
+galleryItems.forEach(item => {
+    item.addEventListener("click", () => {
+        lightboxImage.src = item.querySelector("img").src;
+        lightbox.style.display = "flex";
+    });
+});
+
+closeButton.addEventListener("click", () => {
+    lightbox.style.display = "none";
+});
+
+lightbox.addEventListener("click", e => {
+    if (e.target === lightbox) {
+        lightbox.style.display = "none";
+    }
+});
+
+
+
+/* FOOTER YEAR */
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+
+/* INITIALIZE WEBSITE */
+
+render();
+
+</script>
+
+</body>
+</html>

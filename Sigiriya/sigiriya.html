@@ -1,0 +1,1000 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sigiriya Tour | Rivora Tours</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #07111F;
+    color: #F5F3ED;
+    line-height: 1.7;
+}
+
+:root {
+    --blue: #7DD3FC;
+    --navy: #07111F;
+    --section: #0E2035;
+    --card: #142B43;
+    --muted: #AAB8C7;
+    --border: #29415A;
+}
+
+/* NAVIGATION */
+
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 22px 7%;
+    z-index: 10;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--blue);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--blue);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 130px 8% 80px;
+    background:
+        linear-gradient(90deg,
+        rgba(7,17,31,.92),
+        rgba(7,17,31,.35)),
+        url("https://images.unsplash.com/photo-1588598198321-9735fd5f4c75?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 8vw, 90px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #D5E1EC;
+    font-size: 18px;
+    max-width: 600px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 27px;
+    background: var(--blue);
+    color: var(--navy);
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* COMMON */
+
+.container {
+    width: 86%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-label {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.section-title {
+    font-size: 35px;
+    margin: 10px 0 22px;
+}
+
+.section-title span {
+    color: var(--blue);
+}
+
+.description {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-image {
+    height: 390px;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.about-image:hover img {
+    transform: scale(1.06);
+}
+
+/* INFORMATION STRIP */
+
+.info-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 55px;
+}
+
+.info-box {
+    padding: 25px;
+    background: var(--section);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.info-box h3 {
+    color: var(--blue);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.info-box p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* HIGHLIGHTS */
+
+.highlights {
+    background: var(--section);
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.highlight-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.highlight-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue);
+}
+
+.highlight-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.highlight-card div {
+    padding: 20px;
+}
+
+.highlight-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.highlight-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ITINERARY */
+
+.itinerary {
+    margin-top: 35px;
+    border-left: 2px solid var(--blue);
+    padding-left: 30px;
+}
+
+.itinerary-item {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.itinerary-item::before {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: var(--blue);
+    border-radius: 50%;
+    left: -37px;
+    top: 8px;
+}
+
+.itinerary-item h3 {
+    color: var(--blue);
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.itinerary-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    background: var(--section);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 230px;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* TRAVEL TIPS */
+
+.tips-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 35px;
+    background: var(--section);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    margin-top: 30px;
+}
+
+.tips-box h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.tips-box ul {
+    padding-left: 20px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.tips-box li {
+    margin-bottom: 8px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    text-align: center;
+    background: linear-gradient(135deg, #0E2035, #142B43);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 55px 25px;
+    margin: 80px auto;
+}
+
+.contact-section p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: var(--blue);
+    color: var(--navy);
+    font-weight: 700;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background: rgba(0,0,0,.95);
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 15px;
+    text-align: center;
+    background: var(--section);
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 540px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .highlight-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 230px;
+    }
+
+    .tips-box {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <nav class="navbar">
+
+        <a href="../index.html" class="logo">
+            RIVORA TOURS
+        </a>
+
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="#about">About</a>
+            <a href="#highlights">Highlights</a>
+            <a href="#gallery">Gallery</a>
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            DISCOVER SRI LANKA
+        </div>
+
+        <h1>Sigiriya</h1>
+
+        <p>
+            Explore the legendary Lion Rock and discover
+            the history, culture and natural beauty of Sri Lanka.
+        </p>
+
+        <a href="#about" class="hero-btn">
+            Explore Destination ↓
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+<div class="container">
+
+    <div class="about-grid">
+
+        <div class="about-image">
+            <img <img src="images/sigiriya-main.jpg" alt="Sigiriya Rock">
+        </div>
+
+        <div>
+
+            <div class="section-label">
+                THE ANCIENT WONDER
+            </div>
+
+            <h2 class="section-title">
+                Discover <span>Sigiriya</span>
+            </h2>
+
+            <p class="description">
+                Sigiriya is one of Sri Lanka's most remarkable
+                historical destinations. Rising dramatically above
+                the surrounding landscape, this ancient rock fortress
+                is a remarkable example of early Sri Lankan architecture
+                and engineering.
+            </p>
+
+            <p class="description">
+                Recognised as a UNESCO World Heritage Site, Sigiriya
+                is famous for its ancient frescoes, landscaped water
+                gardens, impressive rock formations and fascinating
+                historical stories.
+            </p>
+
+            <p class="description">
+                Visitors can explore the remains of the ancient
+                palace, discover its artistic heritage and enjoy
+                breathtaking views of the surrounding countryside.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="info-strip">
+
+        <div class="info-box">
+            <h3>Location</h3>
+            <p>Central Province, Sri Lanka</p>
+        </div>
+
+        <div class="info-box">
+            <h3>Heritage</h3>
+            <p>UNESCO World Heritage Site</p>
+        </div>
+
+        <div class="info-box">
+            <h3>Experience</h3>
+            <p>History, Culture & Nature</p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- TOUR HIGHLIGHTS -->
+
+<section class="section highlights" id="highlights">
+
+<div class="container">
+
+    <div class="section-label">
+        PLACES TO DISCOVER
+    </div>
+
+    <h2 class="section-title">
+        Tour <span>Highlights</span>
+    </h2>
+
+    <p class="description">
+        Explore the remarkable attractions around Sigiriya
+        and the Cultural Triangle.
+    </p>
+
+
+    <div class="highlight-grid">
+
+        <div class="highlight-card">
+
+            <img src="images/rock-fortress.jpg" alt="Sigiriya Rock">
+
+            <div>
+                <h3>Sigiriya Rock Fortress</h3>
+                <p>
+                    Discover the ancient rock fortress,
+                    its historical remains and spectacular views.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="highlight-card">
+
+            <img src="images/Dambulla Temple.jpg" alt="Dambulla Temple">
+
+            <div>
+                <h3>Dambulla Cave Temple</h3>
+                <p>
+                    Explore the historic cave temple,
+                    famous for its Buddhist paintings and statues.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="highlight-card">
+
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=800&q=85"
+                 alt="Sri Lanka Wildlife">
+
+            <div>
+                <h3>Wildlife & Nature</h3>
+                <p>
+                    Experience the natural landscapes and
+                    wildlife areas around the Cultural Triangle.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="highlight-card">
+
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=85"
+                 alt="Natural Landscape">
+
+            <div>
+                <h3>Natural Landscapes</h3>
+                <p>
+                    Enjoy beautiful scenery and peaceful
+                    surroundings throughout the region.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="highlight-card">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85"
+                 alt="Sri Lanka Travel">
+
+            <div>
+                <h3>Local Experiences</h3>
+                <p>
+                    Discover the local culture, traditions
+                    and everyday life of Sri Lanka.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="highlight-card">
+
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=85"
+                 alt="Scenic View">
+
+            <div>
+                <h3>Scenic Photography</h3>
+                <p>
+                    Capture memorable moments and
+                    beautiful views during your visit.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- SUGGESTED ITINERARY -->
+
+<section class="section">
+
+<div class="container">
+
+    <div class="section-label">
+        PLAN YOUR VISIT
+    </div>
+
+    <h2 class="section-title">
+        Suggested <span>Itinerary</span>
+    </h2>
+
+    <p class="description">
+        A sample day plan to help you explore Sigiriya
+        and nearby attractions.
+    </p>
+
+
+    <div class="itinerary">
+
+        <div class="itinerary-item">
+            <h3>Morning – Discover Sigiriya</h3>
+            <p>
+                Begin your day by exploring the famous
+                Sigiriya Rock Fortress and its historic surroundings.
+            </p>
+        </div>
+
+        <div class="itinerary-item">
+            <h3>Explore – Cultural Heritage</h3>
+            <p>
+                Discover the ancient architecture, water gardens
+                and historical attractions of the region.
+            </p>
+        </div>
+
+        <div class="itinerary-item">
+            <h3>Afternoon – Nearby Attractions</h3>
+            <p>
+                Visit nearby attractions such as Dambulla
+                and enjoy the cultural beauty of the area.
+            </p>
+        </div>
+
+        <div class="itinerary-item">
+            <h3>Evening – Relax & Enjoy</h3>
+            <p>
+                Enjoy the peaceful surroundings and
+                beautiful natural scenery of Sri Lanka.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- PHOTO GALLERY -->
+
+<section class="section gallery-section" id="gallery">
+
+<div class="container">
+
+    <div class="section-label">
+        CAPTURED MOMENTS
+    </div>
+
+    <h2 class="section-title">
+        Sigiriya <span>Gallery</span>
+    </h2>
+
+    <p class="description">
+        Explore the beauty of Sigiriya through photographs.
+    </p>
+
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1588598198321-9735fd5f4c75?auto=format&fit=crop&w=900&q=85" alt="Sigiriya">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Sri Lanka">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=85" alt="Nature">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85" alt="Landscape">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=85" alt="Scenery">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85" alt="Forest">
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- TRAVEL INFORMATION -->
+
+<section class="section">
+
+<div class="container">
+
+    <div class="section-label">
+        BEFORE YOU TRAVEL
+    </div>
+
+    <h2 class="section-title">
+        Travel <span>Information</span>
+    </h2>
+
+    <div class="tips-box">
+
+        <div>
+            <h3>What to Bring</h3>
+            <ul>
+                <li>Comfortable walking shoes</li>
+                <li>Drinking water</li>
+                <li>Sun protection</li>
+                <li>Camera or smartphone</li>
+                <li>Comfortable clothing</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Helpful Tips</h3>
+            <ul>
+                <li>Start your visit early to avoid the midday heat.</li>
+                <li>Allow enough time for climbing and exploring.</li>
+                <li>Respect local religious customs.</li>
+                <li>Follow visitor safety instructions.</li>
+                <li>Check attraction opening information before travelling.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<div class="container">
+
+    <section class="contact-section">
+
+        <div class="section-label">
+            YOUR ISLAND. YOUR JOURNEY.
+        </div>
+
+        <h2 class="section-title">
+            Explore Sri Lanka with <span>Rivora Tours</span>
+        </h2>
+
+        <p>
+            Interested in discovering Sigiriya?
+            Contact us to discuss your travel plans
+            and create a journey around your interests.
+        </p>
+
+        <a href="../index.html#contact" class="contact-btn">
+            Contact Rivora Tours →
+        </a>
+
+    </section>
+
+</div>
+
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+
+    <span class="close" id="closeLightbox">&times;</span>
+
+    <img id="lightboxImg" src="" alt="Sigiriya Photo">
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    © Pulasthi Mihiran. All Rights Reserved.
+    <br>
+    Designed with PM and Creativity.
+
+</footer>
+
+
+<script>
+
+const galleryImages = document.querySelectorAll(".gallery-item img");
+
+const lightbox = document.getElementById("lightbox");
+
+const lightboxImg = document.getElementById("lightboxImg");
+
+const closeLightbox = document.getElementById("closeLightbox");
+
+galleryImages.forEach(img => {
+
+    img.addEventListener("click", () => {
+
+        lightboxImg.src = img.src;
+
+        lightbox.style.display = "flex";
+
+    });
+
+});
+
+closeLightbox.addEventListener("click", () => {
+
+    lightbox.style.display = "none";
+
+});
+
+lightbox.addEventListener("click", event => {
+
+    if (event.target === lightbox) {
+        lightbox.style.display = "none";
+    }
+
+});
+
+</script>
+
+</body>
+</html>
